@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>homplay 隐私政策</title>
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --text: #16181d;
+    --text2: #5b616e;
+    --line: #e6e8ee;
+    --accent: #2f6bff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d0f13;
+      --card: #16191f;
+      --text: #eef1f6;
+      --text2: #a2a9b6;
+      --line: #252a33;
+      --accent: #6f9bff;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); }
+  body {
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "HarmonyOS Sans SC", "PingFang SC",
+      "Microsoft YaHei", system-ui, sans-serif;
+    -webkit-text-size-adjust: 100%;
+    line-height: 1.75;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 28px 18px 56px; }
+  header { padding: 8px 0 18px; }
+  h1 { font-size: 24px; margin: 0 0 10px; letter-spacing: .2px; }
+  .lead {
+    font-size: 13.5px; color: var(--text2);
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 12px; padding: 13px 14px; margin: 0;
+  }
+  section {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 12px; padding: 15px 16px; margin-top: 12px;
+  }
+  h2 { font-size: 15.5px; margin: 0 0 8px; }
+  p { margin: 0 0 10px; font-size: 14px; color: var(--text2); }
+  p:last-child { margin-bottom: 0; }
+  ul { margin: 0 0 10px; padding-left: 20px; }
+  li { font-size: 14px; color: var(--text2); margin-bottom: 6px; }
+  strong { color: var(--text); font-weight: 600; }
+  .meta {
+    font-size: 13px; color: var(--text2); margin-top: 22px;
+    text-align: center; line-height: 1.9;
+  }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>homplay 隐私政策</h1>
+    <p class="lead">本应用自身不提供、不存储、不分发任何音视频内容。所有播放资源由用户自行配置的第三方接口提供。</p>
+  </header>
+
+  <section>
+    <h2>一、我们是谁</h2>
+    <p>本应用是一款网络视频聚合播放工具。</p>
+    <p>本应用自身不提供、不存储、不分发任何音视频内容，也不包含任何内置内容或片单。本应用是一个“空壳”播放器：所有可播放的资源地址均由用户自行添加（用户自行配置第三方视频源接口），本应用仅按照用户配置的地址发起网络请求并播放，不参与内容的选取与提供。</p>
+  </section>
+
+  <section>
+    <h2>二、我们不收集个人信息</h2>
+    <p>本应用不收集、不上传、不共享任何可识别您个人身份的信息，包括但不限于：姓名、手机号、身份证号、位置信息、通讯录、相册、麦克风、摄像头数据。</p>
+    <p>本应用没有自建的服务端账号体系，不需要注册或登录即可使用全部功能。</p>
+  </section>
+
+  <section>
+    <h2>三、仅保存在本机的数据</h2>
+    <p>以下数据仅保存在您的设备本地，不会上传到任何服务器：</p>
+    <ul>
+      <li>您添加的视频源地址 —— 用于下次启动时恢复配置</li>
+      <li>观看记录 / 收藏 —— 便于继续观看</li>
+      <li>播放设置（解码方式、画面比例等）—— 保持使用偏好</li>
+    </ul>
+    <p>卸载本应用后，上述数据会一并被系统删除。</p>
+  </section>
+
+  <section>
+    <h2>四、网络请求说明</h2>
+    <p>本应用会发起网络请求，用途仅限于：</p>
+    <p>1. 访问您自行配置的视频源 —— 请求由您配置的第三方接口地址发起，请求内容（如搜索关键词）会发送给该第三方，其数据处理方式由其自身隐私政策约束，与本应用无关。请您自行确认所使用第三方源的合规性与可信度。</p>
+    <p>2. 获取视频封面 / 海报图片（若您启用了相关功能）—— 图片地址由视频源返回。</p>
+    <p>3. 获取弹幕（若您启用了相关功能）—— 弹幕接口地址由您自行配置。</p>
+    <p>本应用不会在后台自动上传任何设备信息、使用日志或统计信息。</p>
+  </section>
+
+  <section>
+    <h2>五、权限与本地访问说明</h2>
+    <ul>
+      <li><strong>网络权限</strong>：访问您配置的视频源地址、加载封面图片与弹幕（核心功能必需）。</li>
+      <li><strong>网络状态权限</strong>：判断当前网络类型（Wi-Fi / 移动网络），用于决定播放时的连接方式，提升播放稳定性。</li>
+      <li><strong>后台运行权限</strong>：在您主动切换到后台或息屏时继续播放音频（如“听剧”场景）。不使用该功能时不会有任何后台行为。</li>
+      <li><strong>本地文件读取（仅限您主动选择的那一个文件）</strong>：当您在应用内主动选择外挂字幕文件（.srt / .ass / .ssa / .vtt）或导入源配置文件（.json）时，本应用才会读取您选中的该文件内容，且仅用于对应的播放 / 导入功能。本应用不会扫描、上传或读取您设备上的其它任何文件，也不会在后台访问您的相册、通讯录、短信或通话记录。</li>
+      <li><strong>剪贴板</strong>：仅用于把播放地址等文本<strong>写入</strong>剪贴板，方便您自行分享或粘贴。本应用<strong>不会读取</strong>您剪贴板中的任何内容，也不会上传剪贴板数据。</li>
+    </ul>
+    <p>本应用不申请与上述功能无关的任何权限。</p>
+  </section>
+
+  <section>
+    <h2>六、未成年人保护</h2>
+    <p>本应用为通用播放工具，不面向未成年人提供特定内容。您所播放的内容完全由您自行配置的第三方源决定，请确保所使用的内容来源合法合规。</p>
+  </section>
+
+  <section>
+    <h2>七、数据安全</h2>
+    <ul>
+      <li>本应用存储在设备本地的数据，受 HarmonyOS 应用沙箱保护，其他应用无法访问。</li>
+      <li>本应用不涉及云端数据存储，不存在服务端数据泄露风险。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>八、您的权利</h2>
+    <ul>
+      <li>您可以随时在应用内删除您添加的源、观看记录与收藏。</li>
+      <li>卸载应用即可清除本应用在您设备上的全部数据。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>九、政策更新与联系方式</h2>
+    <p>本应用会在您<strong>首次启动时</strong>以弹窗形式提示您阅读本政策，在您点击“同意并继续”前不会进入应用主界面。</p>
+    <p>若本政策发生变更，我们会在应用内以显著方式提示，并<strong>重新征求您的同意</strong>；继续使用本应用即表示您接受更新后的政策。</p>
+    <p>如对本隐私政策有任何疑问，可通过应用内的反馈渠道联系我们。</p>
+    <p>生效日期：2026 年 10 月 10 日<br />最近更新：2026 年 12 月 7 日</p>
+  </section>
+
+  <section>
+    <h2>特别声明</h2>
+    <p>本应用为技术工具，不提供任何内容。用户使用本应用访问的第三方内容，其版权与合规性由内容提供方及用户自行负责。请遵守当地法律法规，尊重知识产权。</p>
+  </section>
+
+  <p class="meta">homplay<br />本页面为应用市场审核所用的隐私政策公开地址</p>
+</div>
+</body>
+</html>
